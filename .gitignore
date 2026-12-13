@@ -1,0 +1,23 @@
+# Build outputs
+/target/
+*.jar
+
+# IDE
+*.iml
+.idea/workspace.xml
+.idea/misc.xml
+.idea/shelf/
+.vscode/
+
+# Local analysis / tooling / docs (not part of source repository)
+/analysis/
+/docs/
+/tools/
+/tests/
+/deps/
+/lib/
+/review/
+
+# OS
+.DS_Store
+Thumbs.db
